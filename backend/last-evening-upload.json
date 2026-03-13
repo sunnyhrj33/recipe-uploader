@@ -1,0 +1,161 @@
+﻿{
+    "success":  true,
+    "message":  "Upload completed: 19 successful, 0 failed",
+    "total":  19,
+    "successful":  19,
+    "failed":  0,
+    "results":  [
+                    {
+                        "success":  true,
+                        "id":  3597,
+                        "title":  "CNV Spice Yogurt",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3599,
+                        "title":  "Pumpkin Spice Cottage Cheese",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3601,
+                        "title":  "Brazil Nut Cottage Cheese",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3603,
+                        "title":  "Himalayan Cottage Cheese",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3605,
+                        "title":  "Salt \u0026 Pepper Cottage Cheese",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3607,
+                        "title":  "Cashew Goat Yogurt",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3609,
+                        "title":  "CinnaNut Cottage Cheese",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3611,
+                        "title":  "Pili Nuts \u0026 Yogurt",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3613,
+                        "title":  "Pistachios \u0026 Cottage Cheese",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3615,
+                        "title":  "Cinnamon Cottage Cheese",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3617,
+                        "title":  "Cinnanilla Yogurt",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3619,
+                        "title":  "Boiled Egg",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3621,
+                        "title":  "Brazil Nut Yogurt",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3623,
+                        "title":  "Mixed Nut Yogurt",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3625,
+                        "title":  "Pumpkin Seed Cottage Cheese",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3627,
+                        "title":  "Gorgonzola Cheese \u0026 Olives",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3632,
+                        "title":  "Cottage Cheese",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3634,
+                        "title":  "Pecan Yogurt",
+                        "warnings":  [
+
+                                     ]
+                    },
+                    {
+                        "success":  true,
+                        "id":  3636,
+                        "title":  "Almonds \u0026 Yogurt",
+                        "warnings":  [
+
+                                     ]
+                    }
+                ]
+}
